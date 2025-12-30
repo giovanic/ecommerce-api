@@ -3,7 +3,7 @@ ruby "3.3.4"
 
 # Core
 gem "rails", "~> 8.0.4"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.6"
 gem "puma", ">= 5.0"
 
 # Deploy
